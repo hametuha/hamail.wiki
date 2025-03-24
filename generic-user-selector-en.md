@@ -7,7 +7,7 @@ hamail allows you to retrieve user lists filtered by custom conditions.
 
 ![Screenshot 2024-11-25 15 02 48](https://github.com/user-attachments/assets/51a85fdb-d189-4920-bbf6-e35660dd4f58)
 
-*[日本語版はこちら](ジェネリックユーザーセレクター.md)*
+*[日本語版はこちら](ジェネリックユーザーセレクター)*
 
 ## Prerequisites
 

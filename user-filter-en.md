@@ -3,7 +3,7 @@
 User filters allow you to apply filters to a single WP_User_Query. A key feature is the ability to stack multiple filters.
 For an example, see [tests/app/Hametuha/HamailDev/Filters/GmailUsers.php](https://github.com/hametuha/hamail/blob/master/tests/app/Hametuha/HamailDev/Filters/GmailUsers.php), which filters by email address.
 
-*[日本語版はこちら](ユーザーフィルター.md)*
+*[日本語版はこちら](ユーザーフィルター)*
 
 ## Overview of User Filters
 
